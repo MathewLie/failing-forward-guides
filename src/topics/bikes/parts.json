@@ -1,0 +1,450 @@
+[
+  {
+    "id": "frame",
+    "name": "Frame",
+    "system": "frame",
+    "hotspot": { "x": 520, "y": 222 },
+    "oneLiner": "The bike's skeleton: the main tubes that everything else bolts onto.",
+    "whyItMatters": "The frame's size and shape decide how you sit on the bike, and that matters more than any upgrade. A frame that fits lets you stay comfortable (and low) for 56 miles without wrecking your legs for the run.",
+    "signsOfTrouble": [
+      "Cracks, dents or chipped paint near the joints, especially on carbon",
+      "A creak that won't go away after you've checked the seatpost, pedals and cranks",
+      "The bike pulls to one side when you ride with light hands (possible misalignment)"
+    ],
+    "quickMaintenanceTip": "Wipe the frame down after wet or dirty rides and actually look at it. Cleaning is when you notice cracks before they become a problem.",
+    "buyingTips": [
+      "Fit comes first. Get the right size, then worry about material.",
+      "Compare 'stack' (how tall the front end is) and 'reach' (how long it is) on geometry charts. Size labels like 54 or M aren't the same across brands.",
+      "Aluminum is affordable and tough. Carbon is lighter and smoother, but costs more and needs more care.",
+      "Check tire clearance (28 mm or wider is nice) and how many bottle and accessory mounts it has."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "fork",
+    "name": "Fork",
+    "system": "frame",
+    "hotspot": { "x": 718, "y": 300 },
+    "oneLiner": "The two-legged piece that holds the front wheel and turns when you steer.",
+    "whyItMatters": "The fork links your steering to the front wheel, so its shape affects whether the bike feels calm or twitchy. A damaged fork is one of the few failures that can take you down instantly, so give it a look before every race.",
+    "signsOfTrouble": [
+      "Any crack or dent, especially at the crown (where the two legs meet)",
+      "Front wheel doesn't sit centered between the fork legs",
+      "A clunk from the front end when you brake (often the headset, but check)"
+    ],
+    "quickMaintenanceTip": "Every time the front wheel comes off, run your fingers along both fork legs and the dropouts (the slots the axle sits in) to feel for damage.",
+    "buyingTips": [
+      "It usually comes matched to the frame. As a beginner you rarely buy one separately.",
+      "Match the axle type to your wheels: quick-release (a thin skewer) or thru-axle (a thicker bolt-through axle, common on disc-brake bikes).",
+      "After any crash, get a carbon fork inspected before riding hard again."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "headset",
+    "name": "Headset",
+    "system": "frame",
+    "hotspot": { "x": 684, "y": 228 },
+    "oneLiner": "The bearings hidden in the front of the frame that let the fork and handlebars turn smoothly.",
+    "whyItMatters": "You never think about the headset until it's loose or gritty, and then steering feels vague or notchy. A loose headset also makes hard braking feel like a clunk, which is not what you want on a fast descent.",
+    "signsOfTrouble": [
+      "A knock when you hold the front brake and rock the bike forward and back",
+      "Steering feels notchy or 'sticks' in the straight-ahead position",
+      "A visible gap between the spacers or top cover and the frame"
+    ],
+    "quickMaintenanceTip": "Do the rock test: squeeze the front brake, wrap a hand around the top of the headset and rock the bike. Feel a knock? It needs a quick adjustment, usually a 5-minute shop job.",
+    "buyingTips": [
+      "You'll almost never buy one. It comes with the frame.",
+      "If it needs replacing, the shop matches the size standard to your frame. You don't need to learn the codes.",
+      "Sealed bearings are worth asking for if you ride in the rain a lot."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "stem",
+    "name": "Stem",
+    "system": "frame",
+    "secondarySystems": ["contact"],
+    "hotspot": { "x": 695, "y": 163 },
+    "oneLiner": "The short arm that clamps your handlebars to the fork's steering tube.",
+    "whyItMatters": "The stem's length and angle control how stretched out you are. A centimeter or two here can be the difference between comfortable and miserable, and a loose stem bolt is a scary thing to discover mid-race.",
+    "signsOfTrouble": [
+      "Handlebars twist or move when you push on them",
+      "Handlebars and front wheel aren't lined up",
+      "Rust or cracks around the bolts"
+    ],
+    "quickMaintenanceTip": "Tighten stem bolts with a torque wrench to the value printed on the stem. Go in small, even steps in a crisscross pattern, never one bolt all the way at a time.",
+    "buyingTips": [
+      "Length (in mm) is the key spec. A bike fit is the best way to pick it.",
+      "Stem angle (like ±6°) raises or lowers the bars. Flipping it over changes your height.",
+      "Make sure the clamp size matches your handlebars (31.8 mm is the most common)."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "handlebars",
+    "name": "Handlebars",
+    "system": "contact",
+    "hotspot": { "x": 742, "y": 229 },
+    "oneLiner": "Drop bars: the curly road handlebars that give you several places to hold on.",
+    "whyItMatters": "Drop bars let you switch hand positions: the tops for climbing, the hoods for most riding, the drops for speed and descending. Moving around on a long ride keeps your hands, shoulders and neck from going numb.",
+    "signsOfTrouble": [
+      "Bar tape is torn, slippery or unwrapping",
+      "Bars have rotated in the stem (your levers point higher or lower than before)",
+      "Any crack or dent. Replace bars after a crash instead of gambling"
+    ],
+    "quickMaintenanceTip": "Replace bar tape when it gets slick or ratty. It's cheap, makes the whole bike feel new, and grips better with sweaty race hands.",
+    "buyingTips": [
+      "Width should roughly match your shoulder width, usually 38–44 cm for adults.",
+      "'Reach' (how far forward) and 'drop' (how far down) describe the shape. Smaller numbers are friendlier for beginners.",
+      "Aluminum bars are totally fine. Carbon saves a bit of weight but isn't a priority."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "brake-shift-levers",
+    "name": "Brake / Shift Levers",
+    "system": "braking",
+    "secondarySystems": ["drivetrain", "contact"],
+    "hotspot": { "x": 803, "y": 195 },
+    "oneLiner": "The levers on your bars that both brake and change gear. The rubbery tops, called 'hoods', are where your hands rest most of the time.",
+    "whyItMatters": "On road bikes one lever does two jobs: pull it back to brake, push it sideways (or press a button) to shift. Knowing which lever shifts which way before race day saves you from grinding up a hill in the wrong gear.",
+    "signsOfTrouble": [
+      "A lever feels loose or wobbles on the bar",
+      "Brake lever pulls nearly all the way to the bar (needs adjusting, or a 'bleed' for hydraulic brakes)",
+      "Shifts need extra clicks or skip gears"
+    ],
+    "quickMaintenanceTip": "Learn your shifts on easy rides: on most bikes the left lever moves the chain on the front rings (big jumps) and the right lever handles the back (small jumps). Practice until you don't have to look down.",
+    "buyingTips": [
+      "Levers come as part of a 'groupset', the matched set of shifting and braking parts. Buy them as a set.",
+      "Mechanical shifting uses cables. Electronic shifting uses batteries and is lighter to the touch. Both work great.",
+      "Hold the hoods before you buy if you can. Some shapes are bulky for smaller hands."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "front-derailleur",
+    "name": "Front Derailleur",
+    "system": "drivetrain",
+    "hotspot": { "x": 452, "y": 400 },
+    "oneLiner": "The little cage above the front chainrings that pushes the chain between the big and small ring.",
+    "whyItMatters": "Front shifts are your big gear changes: small ring for climbs, big ring for flats and speed. A badly adjusted front derailleur drops chains, and dropping your chain halfway up a climb is a classic race-day fail.",
+    "signsOfTrouble": [
+      "Chain falls off to the inside or outside when you shift",
+      "Scraping or rubbing noise from the front in certain gears",
+      "Shifting up to the big ring is slow or takes a hard push"
+    ],
+    "quickMaintenanceTip": "Ease off the pedals for a split second as you shift the front. Shifting while mashing the pedals is how chains get dropped.",
+    "buyingTips": [
+      "It comes with your groupset. Match the brand and number of speeds (like 11- or 12-speed).",
+      "Some bikes are '1x' (one chainring, no front derailleur). Simpler, but with bigger jumps between gears.",
+      "Electronic front shifting is very reliable, but it's a luxury, not a need."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "rear-derailleur",
+    "name": "Rear Derailleur",
+    "system": "drivetrain",
+    "hotspot": { "x": 228, "y": 500 },
+    "oneLiner": "The spring-loaded arm hanging off the back wheel that moves the chain across your rear gears.",
+    "whyItMatters": "Most of your gear changes happen here. It's also exposed and easy to bend: one knock in transition or a bike that tips over can ruin your shifting before the race even starts.",
+    "signsOfTrouble": [
+      "Chain skips, clicks or won't settle into a gear",
+      "Derailleur looks bent or not straight up and down when viewed from behind",
+      "Chain tries to jump into the spokes in the easiest gear (stop riding: this breaks expensive things)"
+    ],
+    "quickMaintenanceTip": "Never lay your bike down on the chain side. Lean it against something or lay it on its left side so the derailleur doesn't get bent.",
+    "buyingTips": [
+      "It must match your shifters and cassette (same brand family, same number of speeds).",
+      "Check the largest rear cog it supports if you want easier climbing gears.",
+      "The 'derailleur hanger' (the small metal tab holding it on) is designed to bend first. Carry a spare to races and on trips."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "crankset",
+    "name": "Chainrings / Crankset",
+    "system": "drivetrain",
+    "hotspot": { "x": 490, "y": 462 },
+    "oneLiner": "The arms your pedals screw into, plus the toothed rings (chainrings) that pull the chain.",
+    "whyItMatters": "The crankset turns your leg power into chain movement. Chainring sizes set how hard your hardest and easiest gears feel. A 'compact' setup is much kinder on hills than what the pros run.",
+    "signsOfTrouble": [
+      "Creaking or clicking with every pedal stroke",
+      "Side-to-side wobble when you grab a crank arm and wiggle it",
+      "Chainring teeth look pointy like shark fins (worn) or are bent"
+    ],
+    "quickMaintenanceTip": "Got a rhythmic creak? Check the crank bolts and the pedal threads first. They're the most common culprits and the easiest fix.",
+    "buyingTips": [
+      "Chainring sizes look like 50/34 (compact, beginner-friendly), 52/36 (mid-compact) or 53/39 (racier and harder to push).",
+      "Crank length (usually 165–175 mm) should suit your leg length. Shorter cranks are popular in tri because they're easier on your hips in the aero tuck.",
+      "Cranks with a built-in power meter are a great training tool, but not a beginner must-have."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "cassette",
+    "name": "Cassette",
+    "system": "drivetrain",
+    "hotspot": { "x": 250, "y": 440 },
+    "oneLiner": "The stack of gears (called cogs) on the rear wheel.",
+    "whyItMatters": "More teeth on a cog means easier pedaling. Your cassette's range decides whether you can spin up a steep climb or have to grind it out, and grinding on the bike costs you on the run.",
+    "signsOfTrouble": [
+      "Chain skips when you pedal hard, even after the shifting has been adjusted",
+      "Teeth look hooked or worn, especially on the cogs you use most",
+      "A brand-new chain skips on the old cassette (they wear out together)"
+    ],
+    "quickMaintenanceTip": "Clean the cassette when you clean the chain. 'Floss' between the cogs with a rag to get the gunk out that wears everything down.",
+    "buyingTips": [
+      "It's written as a range like 11-28 or 11-34. The bigger the second number, the easier your climbing gear.",
+      "For a hilly course, beginners should go for an easiest cog of 30 teeth or more.",
+      "It must match your number of speeds and your wheel's 'freehub' type. Let the shop confirm."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "chain",
+    "name": "Chain",
+    "system": "drivetrain",
+    "hotspot": { "x": 370, "y": 420 },
+    "oneLiner": "The metal links that carry your power from the front chainrings to the back wheel.",
+    "whyItMatters": "A clean, lubed chain is free speed and smoother shifting. A worn chain 'stretches' and chews up your cassette and chainrings, which cost far more to replace than the chain itself.",
+    "signsOfTrouble": [
+      "Squeaking or a dry, gritty grinding sound",
+      "Black gunk caked on the links",
+      "A chain-checker tool shows it's worn (around 0.5% on 11- and 12-speed chains)"
+    ],
+    "quickMaintenanceTip": "One drop of lube per link, backpedal a few turns, then wipe off the excess. Lube belongs inside the links, not on the outside collecting dirt.",
+    "buyingTips": [
+      "Match the number of speeds on your drivetrain (11-speed chain for 11-speed, and so on).",
+      "A cheap chain-checker tool tells you when to replace it. Often every 2,000–5,000 km, depending on weather and how well you clean it.",
+      "Wax-based lubes stay cleaner. Wet lubes last longer in the rain."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "pedals",
+    "name": "Pedals (Clipless)",
+    "system": "contact",
+    "secondarySystems": ["drivetrain"],
+    "hotspot": { "x": 520, "y": 552 },
+    "oneLiner": "Pedals that lock onto cleats on your cycling shoes. Called 'clipless' because they replaced old-school toe clips (yes, it's confusing).",
+    "whyItMatters": "Clipless pedals keep your feet in the right spot and let you push smoothly through the whole pedal stroke. The catch: almost everyone tips over at a stop sign at least once. Practice clipping out before race day.",
+    "signsOfTrouble": [
+      "Cleats feel loose, wobbly or suddenly hard to clip out of",
+      "Cleat plastic is worn down, so you slip when walking or clipping in",
+      "Pedal feels rough or clicks when you spin it by hand"
+    ],
+    "quickMaintenanceTip": "Practice on grass or holding a wall: twist your heel outward to unclip. And unclip before you need to stop, not as you're stopping.",
+    "buyingTips": [
+      "Road pedals use 3-bolt cleats (bigger platform, more stable). 2-bolt systems are easier to walk in, and some beginners start there.",
+      "Look for adjustable release tension and start with it set light.",
+      "Cleat 'float' (a few degrees of side-to-side wiggle) is kinder to your knees."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "saddle",
+    "name": "Saddle",
+    "system": "contact",
+    "hotspot": { "x": 350, "y": 143 },
+    "oneLiner": "The seat. Narrower and firmer than you'd expect, and that's on purpose.",
+    "whyItMatters": "Saddle comfort can make or break 56 miles. In an aero tuck you rotate forward, so a lot of triathletes use a shorter saddle or one with a cutout to take pressure off soft tissue.",
+    "signsOfTrouble": [
+      "Numbness or sharp pain (not just general soreness) during or after rides",
+      "Bent rails, or the saddle tilts on its own",
+      "Torn cover, or saddle sores that keep coming back"
+    ],
+    "quickMaintenanceTip": "Change one thing at a time (height, then tilt, then forward/back) and ride a few times between changes. Mark your setup with tape so you can get it back after travel.",
+    "buyingTips": [
+      "Width should match your sit bones. Many bike shops can measure them.",
+      "Softer isn't better for long rides. Extra padding can create more pressure points.",
+      "Tri-specific saddles are often short-nosed with a center cutout for riding in aero."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "seatpost",
+    "name": "Seatpost",
+    "system": "frame",
+    "hotspot": { "x": 372, "y": 202 },
+    "oneLiner": "The post that holds your saddle and slides into the frame to set saddle height.",
+    "whyItMatters": "Saddle height is the most important fit setting. Too low wastes power and hurts your knees, too high makes you rock side to side. A slipping seatpost changes it slowly without you noticing.",
+    "signsOfTrouble": [
+      "Your saddle has dropped since the last ride",
+      "Creaking from the seat area when you pedal",
+      "Saddle twists to one side"
+    ],
+    "quickMaintenanceTip": "Wrap a small strip of electrical tape around the post right where it enters the frame. If the tape moves, your post is slipping.",
+    "buyingTips": [
+      "The diameter must match your frame exactly (like 27.2 mm). Check before you buy.",
+      "Setback (how far behind the post the saddle clamps) changes your position. Tri setups often use zero-setback posts to sit further forward.",
+      "Use carbon assembly paste on carbon posts so they grip without over-tightening."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "wheels",
+    "name": "Wheels / Rims",
+    "system": "wheels",
+    "hotspot": { "x": 122, "y": 366 },
+    "oneLiner": "The rims, spokes and hubs that make up each wheel. The rim is the outer hoop that holds the tire.",
+    "whyItMatters": "Wheels are one of the biggest performance upgrades you can make. Deeper rims are more aero, which pays off at triathlon speeds, but they get pushed around more in crosswinds.",
+    "signsOfTrouble": [
+      "Wheel wobbles side to side when you spin it (it's out of 'true')",
+      "Loose or broken spokes. Squeeze pairs together: they should all feel similarly tight",
+      "Rim-brake bikes: a worn, dished-in braking surface on the rim"
+    ],
+    "quickMaintenanceTip": "Spin each wheel and watch the gap to the brake pads or frame. If you can see a wobble, get it trued before race day.",
+    "buyingTips": [
+      "Match your brake type. Rim-brake wheels and disc-brake wheels aren't interchangeable.",
+      "Rim depth: 30–50 mm is a great all-rounder. Very deep wheels are fast but sketchy in strong wind.",
+      "Tubeless-ready rims give you more tire options. Internal rim width affects which tire widths fit best."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "hubs",
+    "name": "Hubs",
+    "system": "wheels",
+    "hotspot": { "x": 768, "y": 456 },
+    "oneLiner": "The center of each wheel, holding the bearings that let it spin around the axle.",
+    "whyItMatters": "Smooth hubs mean less wasted effort. The rear hub also contains the 'freehub', the clever bit that lets you coast without the pedals spinning.",
+    "signsOfTrouble": [
+      "Wheel feels gritty or rough when you turn it slowly by hand",
+      "Side-to-side play when you wiggle the wheel while it's in the bike",
+      "Pedals keep turning when you coast, or pedaling doesn't 'catch'"
+    ],
+    "quickMaintenanceTip": "Hold the frame and wiggle the top of each wheel side to side. Any clunk means the hub bearings or axle need attention.",
+    "buyingTips": [
+      "They come built into your wheels. Beginners rarely buy hubs on their own.",
+      "Know your axle type (quick-release or thru-axle) and spacing so any new wheels fit your frame.",
+      "Sealed cartridge bearings are low-maintenance and easy to replace."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "tires",
+    "name": "Tires",
+    "system": "wheels",
+    "hotspot": { "x": 877, "y": 547 },
+    "oneLiner": "The rubber that touches the road: your only source of grip, and your main source of flats.",
+    "whyItMatters": "Tires affect speed, comfort and grip more than people expect. Good tires at the right pressure roll faster and puncture less, and flats are the most common mechanical that ends race days.",
+    "signsOfTrouble": [
+      "Cuts, embedded glass, or visible threads poking through the rubber",
+      "A flattened, squared-off strip down the middle of the tread",
+      "Cracks or bulges in the sidewall"
+    ],
+    "quickMaintenanceTip": "Pump to your target pressure before every ride. Tires lose a little air every day. That's normal, not a puncture.",
+    "buyingTips": [
+      "Width: 25–28 mm is the modern sweet spot for speed and comfort.",
+      "Setups: clincher with an inner tube (simplest), tubeless (fewer flats, lower pressure), or tubular (glued on, mostly for racing).",
+      "Pick a race tire with some puncture protection. Speed means nothing if you're stuck at the side of the road."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "brakes",
+    "name": "Brakes (Rim or Disc)",
+    "system": "braking",
+    "hotspot": { "x": 712, "y": 404 },
+    "oneLiner": "The calipers that slow you down, either by squeezing the wheel's rim or a metal disc (rotor) at the hub. This bike shows disc brakes.",
+    "whyItMatters": "Rim brakes are light and simple. Disc brakes stop better in the wet and need less hand strength. Either way, confident braking lets you descend smoothly instead of riding the brakes in a panic.",
+    "signsOfTrouble": [
+      "Squealing, grinding, or metal-on-metal sounds",
+      "Brake pads worn down past their wear lines",
+      "Disc: spongy lever that pulls too far. Rim: pads touching the tire or missing the rim"
+    ],
+    "quickMaintenanceTip": "Keep lube and spray far away from disc rotors and pads. Contaminated pads squeal and barely stop. Clean rotors with isopropyl alcohol only.",
+    "buyingTips": [
+      "Your frame decides your brake type. You can't easily switch between rim and disc later.",
+      "Hydraulic disc brakes need less hand force than mechanical (cable-pulled) discs.",
+      "Rotor size (often 140 or 160 mm) is set by the frame and fork. Bigger rotors mean more stopping power."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "bottle-cages",
+    "name": "Bottle Cages",
+    "system": "frame",
+    "hotspot": { "x": 561, "y": 340 },
+    "oneLiner": "Holders that bolt onto your frame to carry water bottles.",
+    "whyItMatters": "Drinking on the bike isn't optional on a 70.3. A common starting point is roughly a bottle an hour, more in the heat. Cages that grip your bottles mean you don't launch them on the first bumpy road.",
+    "signsOfTrouble": [
+      "Bottles rattle or pop out over bumps",
+      "Cage bolts are loose or rusty",
+      "Cage is bent or cracked"
+    ],
+    "quickMaintenanceTip": "Snug the bolts gently (they strip easily) and test by riding over some bumps. Practice grabbing and returning a bottle without looking down.",
+    "buyingTips": [
+      "Grippy, simple cages beat ultralight ones for racing. Losing a bottle hurts more than carrying an extra 20 grams.",
+      "Side-entry cages help on small frames where the bottle hits the top tube.",
+      "Count your frame's bottle mounts before you plan your hydration."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "aero-bars",
+    "name": "Aero Bars (Clip-ons)",
+    "system": "tri",
+    "secondarySystems": ["contact"],
+    "addon": true,
+    "hotspot": { "x": 836, "y": 128 },
+    "oneLiner": "Extensions that clamp onto your handlebars so you can rest on your forearms in a narrow, low position.",
+    "whyItMatters": "At speed, most of your effort goes into pushing air out of the way. Aero bars make you smaller and let your upper body relax on long flat stretches. Big speed gain, no extra watts.",
+    "signsOfTrouble": [
+      "Bars slip or rotate on the handlebars",
+      "Arm pads cracked, loose, or soaked and smelly",
+      "Neck or shoulders hurt within 20 minutes (usually a fit problem, not a 'toughen up' problem)"
+    ],
+    "quickMaintenanceTip": "Practice riding in aero on quiet roads first. Come up to the base bar for corners, descents and near other riders, because you brake and steer from the hoods.",
+    "buyingTips": [
+      "Make sure the clamps fit your handlebar and there's room beside the stem.",
+      "Adjustable pad width and height matter more than the extension shape.",
+      "Check the rules: clip-ons are fine in most non-drafting triathlons, but not in road races or most group rides."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "bento-box",
+    "name": "Bento Box",
+    "system": "tri",
+    "addon": true,
+    "hotspot": { "x": 632, "y": 182 },
+    "oneLiner": "A small bag on the top tube that keeps gels, chews and snacks within easy reach.",
+    "whyItMatters": "Fueling on the bike sets up your run. A bento box lets you eat without digging around in pockets or sitting up out of your aero position.",
+    "signsOfTrouble": [
+      "Zipper sticks, or the lid won't stay shut",
+      "Straps loosen and the bag rubs your knees",
+      "Leftover sticky gel residue (gross, and it attracts everything)"
+    ],
+    "quickMaintenanceTip": "Practice opening the bento and a gel with one hand on training rides. On race day, pack it in the order you'll eat things.",
+    "buyingTips": [
+      "Bolt-on bentos (using top-tube mounts, if your frame has them) are steadier than strap-on ones.",
+      "Room for 3–6 gels is plenty for a 70.3.",
+      "Easy one-handed opening matters more than size."
+    ],
+    "myFailureNote": ""
+  },
+  {
+    "id": "rear-hydration",
+    "name": "Rear Bottle Mount",
+    "system": "tri",
+    "addon": true,
+    "hotspot": { "x": 258, "y": 112 },
+    "oneLiner": "A bracket behind the saddle that holds one or two extra bottle cages.",
+    "whyItMatters": "It adds bottle space without crowding the frame, which frees it up for a bento box or tool storage. On a long, hot course, extra bottles mean fewer risky grabs at aid stations.",
+    "signsOfTrouble": [
+      "Bottles eject over bumps (a classic race-course sight)",
+      "The mount sags or rotates to one side",
+      "Cage bolts work loose"
+    ],
+    "quickMaintenanceTip": "Reaching behind you for a bottle is a skill. Practice on a straight, quiet road before you try it in a race.",
+    "buyingTips": [
+      "Check it fits your saddle rails (round metal rails vs. oval carbon rails).",
+      "Use cages with strong grip. Rear bottles fly out easily.",
+      "Make sure it clears your legs and the rear tire at your saddle height."
+    ],
+    "myFailureNote": ""
+  }
+]

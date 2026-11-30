@@ -1,0 +1,84 @@
+import { topics } from '../topics/registry'
+import { Link } from '../router'
+import SiteHeader from '../components/SiteHeader'
+import Footer from '../components/Footer'
+import TopicIcon from '../components/TopicIcon'
+import { usePageMeta } from '../hooks/usePageMeta'
+
+export default function HubPage() {
+  usePageMeta(
+    'Failing Forward Guides · Learn it the hard way, faster',
+    'Beginner-friendly, interactive guides to triathlon gear and skills, written by someone learning them in real time. Start with Biking for Failures.',
+  )
+
+  return (
+    <>
+      <SiteHeader />
+      <main className="mx-auto max-w-6xl px-4 sm:px-6">
+        <section className="pt-12 pb-12 sm:pt-20 sm:pb-16">
+          <p className="animate-rise text-xs font-bold tracking-[0.2em] text-accent uppercase">Failing Forward Guides</p>
+          <h1 className="mt-4 animate-rise font-display text-[clamp(2.75rem,13vw,6.5rem)] leading-[0.92] font-bold tracking-tighter [animation-delay:80ms]">
+            <span className="text-muted">[</span>Topic<span className="text-muted">]</span>
+            <br />
+            for <span className="text-accent">Failures.</span>
+          </h1>
+          <p className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-fg/80 [animation-delay:160ms] sm:text-xl">
+            I'm learning triathlon in public and failing at most of it. These are the guides I wish I'd had: plain English, no gatekeeping,
+            built while training for my first IRONMAN 70.3.
+          </p>
+        </section>
+
+        <section aria-labelledby="guides-title">
+          <h2 id="guides-title" className="mb-5 text-xs font-bold tracking-widest text-muted uppercase">
+            The guides
+          </h2>
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {topics.map((entry, i) =>
+              entry.status === 'live' ? (
+                <li key={entry.slug} className="animate-rise sm:col-span-2" style={{ animationDelay: `${200 + i * 70}ms` }}>
+                  <Link
+                    to={`/${entry.slug}`}
+                    className="group relative flex flex-col gap-6 overflow-hidden rounded-[28px] border border-accent/40 bg-surface p-6 transition hover:border-accent sm:flex-row sm:items-center sm:p-8"
+                  >
+                    <div aria-hidden className="absolute -right-16 -bottom-24 size-72 rounded-full bg-accent/10 blur-3xl transition group-hover:bg-accent/20" />
+                    <div className="relative grid size-20 shrink-0 place-items-center rounded-2xl bg-accent text-accent-ink">
+                      <TopicIcon name={entry.icon} className="size-12" />
+                    </div>
+                    <div className="relative flex-1">
+                      <span className="mb-2 inline-block rounded-full bg-accent/15 px-2.5 py-1 text-xs font-bold tracking-wider text-accent uppercase">
+                        Live now
+                      </span>
+                      <h3 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">{entry.topic.meta.title}</h3>
+                      <p className="mt-2 max-w-lg text-fg/75">{entry.topic.meta.tagline}</p>
+                    </div>
+                    <span className="relative inline-flex items-center gap-2 self-start rounded-full bg-accent px-5 py-3 font-semibold text-accent-ink transition group-hover:gap-3 sm:self-center">
+                      Explore {entry.topic.parts.length} parts <span aria-hidden>→</span>
+                    </span>
+                  </Link>
+                </li>
+              ) : (
+                <li
+                  key={entry.slug}
+                  className="animate-rise rounded-[28px] border border-dashed border-line bg-surface/50 p-6"
+                  style={{ animationDelay: `${200 + i * 70}ms` }}
+                >
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="grid size-14 place-items-center rounded-2xl bg-surface-2 text-muted">
+                      <TopicIcon name={entry.icon} className="size-9" />
+                    </div>
+                    <span className="rounded-full border border-line px-2.5 py-1 text-xs font-bold tracking-wider text-muted uppercase">
+                      Coming soon
+                    </span>
+                  </div>
+                  <h3 className="mt-5 font-display text-2xl font-bold tracking-tight text-fg/80">{entry.title}</h3>
+                  <p className="mt-1 text-muted">{entry.blurb}</p>
+                </li>
+              ),
+            )}
+          </ul>
+        </section>
+      </main>
+      <Footer />
+    </>
+  )
+}

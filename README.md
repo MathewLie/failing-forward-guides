@@ -1,0 +1,97 @@
+# Failing Forward Guides
+
+Interactive "[Topic] for Failures" guides. First up: **Biking for Failures**, an explorable road bike.
+
+Vite + React + TypeScript + Tailwind v4. Static site, no backend, deploys to Netlify.
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # type-check + build + per-topic share pages → dist/
+npm run preview    # serve the production build
+npm run og         # regenerate social share images in public/og/
+```
+
+## Project layout
+
+```
+src/
+  topics/
+    types.ts            ← the schema (Part, TopicMeta, Pick…)
+    registry.ts         ← every topic on the hub, live or "coming soon"
+    bikes/
+      topic.json        ← title, copy, systems (filters), viewBox, checklist
+      parts.json        ← one entry per part: all the card copy + hotspot position
+      BikeIllustration.tsx  ← the hand-drawn SVG, one <g> per part
+      index.ts          ← glues the three together
+  components/           ← generic: PartExplorer, DetailCard, BottomSheet, FilterChips, PartList, Checklist…
+  pages/                ← HubPage, TopicPage, NotFound
+scripts/
+  generate-og.mjs       ← builds public/og/og-home.png + og-<slug>.png
+  postbuild.mjs         ← writes dist/<slug>/index.html with that topic's meta tags
+```
+
+## Add your failure notes
+
+Open `src/topics/bikes/parts.json`, find the part, and fill in `myFailureNote`:
+
+```json
+{
+  "id": "pedals",
+  "name": "Pedals (Clipless)",
+  ...
+  "myFailureNote": "Tipped over at a red light in front of an entire café. Twice."
+}
+```
+
+Leave it as `""` and the card shows a placeholder. Save, and the dev server updates instantly. Commit and push, and Netlify redeploys.
+
+## Add a new topic (e.g. Swimming)
+
+1. **Copy the folder:** `src/topics/bikes` → `src/topics/swimming`.
+2. **Edit `topic.json`:** `slug` (becomes the URL, `/swimming`), `title` ("Swimming for Failures"), copy, `systems` (the filter chips), and `viewBox`. Remove `checklist` / `addonSystem` if you don't need them.
+3. **Edit `parts.json`:** one object per part. `id` is the deep-link hash (`/swimming#goggles`), `system` must match a system id, and `hotspot` is an `{x, y}` inside your viewBox.
+4. **Draw the illustration** (rename `BikeIllustration.tsx`). Wrap each part in `<g {...part('goggles', 'light')}>` and use `currentColor` for anything that should glow when highlighted. Tones: `light | mid | dark | tire`. Optional: `className="draw" pathLength={1}` on a stroke for the draw-on intro.
+5. **Register it** in `src/topics/registry.ts`: replace the `coming-soon` entry with
+   `{ status: 'live', slug: 'swimming', topic: swimming, icon: 'swim' }`.
+6. Run `npm run og` to generate its share image, then commit.
+
+No component changes needed. The explorer, cards, filters, list, deep links and share-page meta all come from the data.
+
+## Adding product picks later
+
+The schema already supports it. Add a `picks` array to any part and a "My picks" block appears on its card:
+
+```json
+"picks": [
+  { "name": "…", "why": "…", "priceRange": "$$", "tag": "Best value", "url": "https://…" }
+]
+```
+
+## Deploy to Netlify
+
+`netlify.toml` already sets the build command (`npm run build`), the publish folder (`dist`), Node 22 and the SPA redirect.
+
+**Option A: GitHub + Netlify (recommended, auto-deploys on every push)**
+
+1. Create an empty repo on GitHub (no README), then:
+   ```bash
+   git remote add origin https://github.com/<you>/failing-forward-guides.git
+   git push -u origin main
+   ```
+2. In Netlify: **Add new site → Import an existing project → GitHub**, pick the repo. The settings are read from `netlify.toml`, so just hit **Deploy**.
+3. **Site configuration → Change site name** to something like `failingforwardguides` (your URL becomes `failingforwardguides.netlify.app`).
+4. Trigger one more deploy (**Deploys → Trigger deploy**) so share links use the final URL. Netlify passes the site URL to the build as `$URL`.
+
+**Option B: Netlify CLI (manual deploys)**
+
+```bash
+npm install -g netlify-cli
+netlify login          # opens your browser
+netlify init           # create a new site (or `netlify link` to an existing one)
+netlify deploy --build --prod
+```
+
+With the CLI, set the share-link URL yourself: `SITE_URL=https://<your-site>.netlify.app netlify deploy --build --prod`.
+
+**Check your share cards** after deploying by pasting the link into https://www.opengraph.xyz.

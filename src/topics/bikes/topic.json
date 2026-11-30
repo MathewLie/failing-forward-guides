@@ -1,0 +1,80 @@
+{
+  "slug": "bikes",
+  "title": "Biking for Failures",
+  "shortTitle": "Biking",
+  "eyebrow": "Guide 01 · Road bikes",
+  "tagline": "Every part of a road bike, explained by someone still figuring it out.",
+  "description": "An interactive, beginner-friendly guide to every part of a road bike — what it does, why it matters on race day, and how not to break it. Built while training for a first IRONMAN 70.3.",
+  "heroBlurb": "I bought a road bike for my first IRONMAN 70.3 and immediately realized I didn't know what half of it was called. So I made this. Tap any part.",
+  "viewBox": "60 80 880 545",
+  "illustrationLabel": "Side-view illustration of a road bike with drop handlebars. Each labeled part can be opened for details.",
+  "addonSystem": "tri",
+  "addonToggleLabel": "Tri add-ons",
+  "systems": [
+    {
+      "id": "drivetrain",
+      "label": "Drivetrain",
+      "description": "Everything that turns your legs into forward motion."
+    },
+    {
+      "id": "braking",
+      "label": "Braking",
+      "description": "Everything that slows you down on purpose."
+    },
+    {
+      "id": "contact",
+      "label": "Contact Points",
+      "description": "The three places you touch the bike: hands, butt, feet."
+    },
+    {
+      "id": "wheels",
+      "label": "Wheels & Tires",
+      "description": "The round things. Also where most flats happen."
+    },
+    {
+      "id": "frame",
+      "label": "Frame & Fit",
+      "description": "The skeleton, plus the parts that set your position."
+    },
+    {
+      "id": "tri",
+      "label": "Tri Add-ons",
+      "description": "Bolt-ons that turn a road bike into a triathlon bike."
+    }
+  ],
+  "checklist": {
+    "title": "Pre-Race Bike Check",
+    "subtitle": "Screenshot this. Run it the night before and again on race morning.",
+    "groups": [
+      {
+        "title": "Night before",
+        "items": [
+          "Tires: no cuts, glass or bald spots",
+          "Brakes: firm levers, no rubbing",
+          "Shift through every gear",
+          "Chain cleaned and lubed",
+          "Bolts snug: stem, bars, seatpost",
+          "Shifting + bike computer charged"
+        ]
+      },
+      {
+        "title": "Pack",
+        "items": [
+          "Tube or plugs, levers, CO2/pump",
+          "Multi-tool",
+          "Bottles filled, bento loaded",
+          "Race number on bike + helmet"
+        ]
+      },
+      {
+        "title": "Race morning",
+        "items": [
+          "Pump tires to race pressure",
+          "Wheels: QRs closed, axles tight",
+          "Easy gear for the mount line",
+          "Walk it: swim in → bike → bike out"
+        ]
+      }
+    ]
+  }
+}
