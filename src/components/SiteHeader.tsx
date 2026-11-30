@@ -6,7 +6,7 @@ export default function SiteHeader({ crumb }: { crumb?: string }) {
     <header className="sticky top-0 z-40 border-b border-line/60 bg-ink/80 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
         <Link to="/" className="flex min-w-0 items-center gap-2.5 font-display font-bold tracking-tight">
-          <Logo className="size-7 shrink-0" />
+          <Logo className="size-8 shrink-0" />
           <span className="truncate">
             Failing Forward<span className="hidden text-muted sm:inline"> Guides</span>
           </span>

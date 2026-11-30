@@ -6,6 +6,7 @@ import PartList from '../components/PartList'
 import Checklist from '../components/Checklist'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { Link } from '../router'
+import Scribble from '../components/Scribble'
 
 export default function TopicPage({ topic }: { topic: Topic }) {
   const { meta } = topic
@@ -24,12 +25,7 @@ export default function TopicPage({ topic }: { topic: Topic }) {
               <>
                 <br />
                 <span className="text-muted">for </span>
-                <span className="relative inline-block text-accent">
-                  {rest.join(' for ')}
-                  <svg aria-hidden viewBox="0 0 300 20" preserveAspectRatio="none" className="absolute -bottom-1 left-0 h-3 w-full sm:-bottom-2 sm:h-4">
-                    <path d="M3 14 C 60 4, 140 4, 297 10" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" className="draw" pathLength={1} />
-                  </svg>
-                </span>
+                <Scribble>{rest.join(' for ')}</Scribble>
               </>
             )}
           </h1>

@@ -1,5 +1,6 @@
 import { topics } from '../topics/registry'
 import { Link } from '../router'
+import Scribble from '../components/Scribble'
 import SiteHeader from '../components/SiteHeader'
 import Footer from '../components/Footer'
 import TopicIcon from '../components/TopicIcon'
@@ -20,7 +21,8 @@ export default function HubPage() {
           <h1 className="mt-4 animate-rise font-display text-[clamp(2.75rem,13vw,6.5rem)] leading-[0.92] font-bold tracking-tighter [animation-delay:80ms]">
             <span className="text-muted">[</span>Topic<span className="text-muted">]</span>
             <br />
-            for <span className="text-accent">Failures.</span>
+            for <Scribble>Failures</Scribble>
+            <span className="text-accent">.</span>
           </h1>
           <p className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-fg/80 [animation-delay:160ms] sm:text-xl">
             Hey I'm Matt! I signed up for an IRONMAN 70.3 with zero triathlon experience, and I've been failing my way

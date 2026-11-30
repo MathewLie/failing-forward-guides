@@ -11,7 +11,9 @@ mkdirSync(OUT, { recursive: true })
 
 const ACCENT = '#a8d8ff'
 const INK = '#06192b'
-const FF_PATH = 'M6 24V8h7M6 15.5h5M19 24V8h7M19 15.5h5' // same as src/components/Logo.tsx (32x32 box)
+const LOGO = JSON.parse(readFileSync(join(ROOT, 'src/components/logo-paths.json'), 'utf8'))
+const STACKED = JSON.parse(readFileSync(join(ROOT, 'scripts/logo-stacked.json'), 'utf8'))
+const CREAM = '#efece2'
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
 // Simplified line-art road bike (same geometry as the site illustration, scaled).
@@ -35,7 +37,7 @@ const bike = (x, y, s, color = '#e4e8ee') => `
     `<circle cx="${cx}" cy="${cy}" r="11" fill="${ACCENT}" stroke="#0a0b0d" stroke-width="5"/><circle cx="${cx}" cy="${cy}" r="20" stroke="${ACCENT}" stroke-width="3" opacity=".45"/>`).join('')}
 </g>`
 
-function card({ eyebrow, line1, line2, sub, withBike }) {
+function card({ eyebrow, line1, line2, sub, withBike, withWordmark }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
     <radialGradient id="g" cx="78%" cy="62%" r="55%"><stop offset="0" stop-color="${ACCENT}" stop-opacity=".18"/><stop offset="1" stop-color="${ACCENT}" stop-opacity="0"/></radialGradient>
@@ -43,9 +45,9 @@ function card({ eyebrow, line1, line2, sub, withBike }) {
   <rect width="1200" height="630" fill="#0a0b0d"/>
   <rect width="1200" height="630" fill="url(#g)"/>
   ${withBike ? bike(610, 150, 0.6) : ''}
+  ${withWordmark ? `<svg x="640" y="150" width="500" height="330" viewBox="${STACKED.viewBox}" preserveAspectRatio="xMidYMid meet"><g fill="${CREAM}"><path d="${STACKED.failing}"/><path d="${STACKED.forward}"/></g></svg>` : ''}
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-    <rect x="72" y="72" width="44" height="44" rx="12" fill="${ACCENT}"/>
-    <path transform="translate(72 72) scale(1.375)" d="${FF_PATH}" stroke="${INK}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <svg x="72" y="72" width="44" height="44" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#1b1e24"/><g transform="${LOGO.monogram.transform}" fill="${CREAM}"><path d="${LOGO.monogram.back}" opacity="${LOGO.monogram.backOpacity}"/><path d="${LOGO.monogram.front}"/></g></svg>
     <text x="132" y="104" fill="#f3f5f7" font-size="26" font-weight="700" letter-spacing="1">FAILING FORWARD GUIDES</text>
     <text x="72" y="210" fill="${ACCENT}" font-size="24" font-weight="700" letter-spacing="4">${esc(eyebrow.toUpperCase())}</text>
     <text x="68" y="318" fill="#f3f5f7" font-size="104" font-weight="800" letter-spacing="-4">${esc(line1)}</text>
@@ -61,7 +63,7 @@ async function render(name, svg) {
   console.log('✓ public/og/' + name)
 }
 
-await render('og-home.png', card({ eyebrow: 'Learning it the hard way', line1: '[Topic]', line2: 'Failures.', sub: 'Triathlon guides from a total beginner (me).', withBike: false }))
+await render('og-home.png', card({ eyebrow: 'Learning it the hard way', line1: '[Topic]', line2: 'Failures.', sub: 'Triathlon guides from a total beginner (me).', withBike: false, withWordmark: true }))
 
 const topicsDir = join(ROOT, 'src/topics')
 for (const slug of readdirSync(topicsDir)) {
@@ -76,6 +78,6 @@ for (const slug of readdirSync(topicsDir)) {
 }
 
 // Apple touch icon
-await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180"><rect width="180" height="180" fill="${ACCENT}"/><path transform="translate(0 0) scale(5.625)" d="${FF_PATH}" stroke="${INK}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`))
+await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180"><rect width="180" height="180" fill="#14161a"/><svg width="180" height="180" viewBox="0 0 100 100"><g transform="${LOGO.monogram.transform}" fill="${CREAM}"><path d="${LOGO.monogram.back}" opacity="${LOGO.monogram.backOpacity}"/><path d="${LOGO.monogram.front}"/></g></svg></svg>`))
   .png().toFile(join(ROOT, 'public/apple-touch-icon.png'))
 console.log('✓ public/apple-touch-icon.png')
