@@ -5,6 +5,7 @@ import SiteHeader from '../components/SiteHeader'
 import Footer from '../components/Footer'
 import TopicIcon from '../components/TopicIcon'
 import { usePageMeta } from '../hooks/usePageMeta'
+import mattPhoto from '../assets/matt.webp'
 
 export default function HubPage() {
   usePageMeta(
@@ -16,19 +17,36 @@ export default function HubPage() {
     <>
       <SiteHeader />
       <main className="mx-auto max-w-6xl px-4 sm:px-6">
-        <section className="pt-12 pb-12 sm:pt-20 sm:pb-16">
-          <p className="animate-rise text-xs font-bold tracking-[0.2em] text-accent uppercase">Failing Forward Guides</p>
-          <h1 className="mt-4 animate-rise font-display text-[clamp(2.75rem,13vw,6.5rem)] leading-[0.92] font-bold tracking-tighter [animation-delay:80ms]">
-            <span className="text-muted">[</span>Topic<span className="text-muted">]</span>
-            <br />
-            for <Scribble>Failures</Scribble>
-            <span className="text-accent">.</span>
-          </h1>
-          <p className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-fg/80 [animation-delay:160ms] sm:text-xl">
-            Hey I'm Matt! I signed up for an IRONMAN 70.3 with zero triathlon experience, and I've been failing my way
-            through it ever since. These are the guides I wish I had when I started - no gatekeeping, no confusing jargon, just
-            what I learned the hard way.
-          </p>
+        <section className="grid items-center gap-10 pt-12 pb-12 sm:pt-20 sm:pb-16 lg:grid-cols-[1fr_auto] lg:gap-16">
+          <div>
+            <p className="animate-rise text-xs font-bold tracking-[0.2em] text-accent uppercase">Failing Forward Guides</p>
+            <h1 className="mt-4 animate-rise font-display text-[clamp(2.75rem,13vw,6.5rem)] leading-[0.92] font-bold tracking-tighter [animation-delay:80ms]">
+              <span className="text-muted">[</span>Topic<span className="text-muted">]</span>
+              <br />
+              for <Scribble>Failures</Scribble>
+              <span className="text-accent">.</span>
+            </h1>
+            <p className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-fg/80 [animation-delay:160ms] sm:text-xl">
+              Hey I'm Matt! I signed up for an IRONMAN 70.3 with zero triathlon experience, and I've been failing my way
+              through it ever since. These are the guides I wish I had when I started - no gatekeeping, no confusing jargon, just
+              what I learned the hard way.
+            </p>
+          </div>
+          <figure className="relative mx-auto animate-rise [animation-delay:240ms] lg:mx-0">
+            <div aria-hidden className="absolute -inset-6 rounded-full bg-accent/15 blur-2xl" />
+            <div className="relative rounded-full bg-gradient-to-br from-accent via-accent/40 to-transparent p-1.5">
+              <img
+                src={mattPhoto}
+                alt="Matt, the guy who made this site, throwing up a peace sign"
+                width={480}
+                height={480}
+                className="size-52 rounded-full border-4 border-ink object-cover sm:size-64 lg:size-80"
+              />
+            </div>
+            <figcaption className="absolute -bottom-2 left-1/2 -translate-x-1/2 -rotate-3 rounded-full bg-paper px-4 py-1 font-hand text-2xl whitespace-nowrap text-accent-ink shadow-lg lg:left-auto lg:-right-2 lg:translate-x-0">
+              hi, that's me :)
+            </figcaption>
+          </figure>
         </section>
 
         <section aria-labelledby="guides-title">
