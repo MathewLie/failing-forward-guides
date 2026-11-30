@@ -90,7 +90,7 @@ export default function Checklist({ slug, data }: { slug: string; data: Checklis
           </div>
 
           <div className="relative mt-5 flex items-center justify-between border-t border-line pt-4 text-xs text-muted">
-            <span>Keep failing forward.</span>
+            <span>Keep Failing Forward</span>
             <span className="font-semibold text-fg">@mattli._</span>
           </div>
         </div>

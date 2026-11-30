@@ -61,7 +61,7 @@ async function render(name, svg) {
   console.log('✓ public/og/' + name)
 }
 
-await render('og-home.png', card({ eyebrow: 'Learn it the hard way, faster', line1: '[Topic]', line2: 'Failures.', sub: 'Interactive triathlon guides from a first-timer.', withBike: false }))
+await render('og-home.png', card({ eyebrow: 'Learning it the hard way', line1: '[Topic]', line2: 'Failures.', sub: 'Triathlon guides from a total beginner (me).', withBike: false }))
 
 const topicsDir = join(ROOT, 'src/topics')
 for (const slug of readdirSync(topicsDir)) {

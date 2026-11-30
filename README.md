@@ -32,6 +32,10 @@ scripts/
   postbuild.mjs         ← writes dist/<slug>/index.html with that topic's meta tags
 ```
 
+## Writing copy
+
+Everything on the site should sound like me talking to you. Read [docs/VOICE.md](docs/VOICE.md) before writing or editing any text.
+
 ## Add your failure notes
 
 Open `src/topics/bikes/parts.json`, find the part, and fill in `myFailureNote`:

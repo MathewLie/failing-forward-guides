@@ -1,14 +1,16 @@
 {
   "title": "Biking for Failures: The Quiz",
   "tagline": "Tap the part. Name its job. Diagnose real problems. No gimmes.",
-  "description": "An interactive road bike quiz: find parts on the bike, diagnose real problems, and learn what every component actually does. Built for first-time triathletes.",
+  "description": "A road bike quiz for beginners: find parts on the bike, figure out what's broken, and actually learn what everything does. Made while training for my first 70.3.",
   "questions": [
     {
       "id": "find-front-derailleur",
       "kind": "locate",
       "prompt": "Find the front derailleur.",
-      "answer": ["front-derailleur"],
-      "explanation": "It's the small cage clamped to the seat tube, right above the chainrings.",
+      "answer": [
+        "front-derailleur"
+      ],
+      "explanation": "It's the little cage clamped onto the seat tube, right above your chainrings.",
       "followUp": {
         "prompt": "So what's its job?",
         "options": [
@@ -17,15 +19,17 @@
           "Stops the chain bouncing off over bumps",
           "Lets you coast without the pedals turning"
         ],
-        "explanation": "Front derailleur = chainrings = the big jumps between easy and hard. The rear derailleur handles the cassette, and coasting comes from the freehub in the rear hub."
+        "explanation": "Front derailleur = front chainrings = your big jumps between easy and hard. The rear derailleur handles the cassette, and coasting comes from the freehub in your back hub."
       }
     },
     {
       "id": "find-rear-derailleur",
       "kind": "locate",
       "prompt": "Find the rear derailleur.",
-      "answer": ["rear-derailleur"],
-      "explanation": "It hangs below the cassette on the back wheel, with two little pulley wheels the chain snakes through.",
+      "answer": [
+        "rear-derailleur"
+      ],
+      "explanation": "It's hanging below the cassette on the back wheel, with two little pulley wheels the chain snakes through.",
       "followUp": {
         "prompt": "Besides shifting, what's its other job?",
         "options": [
@@ -34,87 +38,131 @@
           "Lets the rear wheel coast",
           "Slows the chain down when you brake"
         ],
-        "explanation": "Its spring-loaded cage takes up slack as the chain moves between big and small cogs. Your gear range comes from the cassette and chainrings; coasting comes from the freehub."
+        "explanation": "Its spring-loaded arm takes up the extra chain when you move between big and small cogs. Your gear range comes from the cassette and chainrings, and coasting comes from the freehub."
       }
     },
     {
       "id": "find-cassette",
       "kind": "locate",
       "prompt": "Find the cassette.",
-      "answer": ["cassette"],
-      "explanation": "The cassette is the stack of cogs on the rear hub.",
+      "answer": [
+        "cassette"
+      ],
+      "explanation": "The cassette is the stack of gears (cogs) on your back wheel.",
       "followUp": {
         "prompt": "Which cassette has the easiest climbing gear?",
-        "options": ["11-34", "11-28", "11-25", "12-25"],
-        "explanation": "The second number is the biggest cog. More teeth on the rear cog = easier pedaling, so 11-34 wins on a steep hill."
+        "options": [
+          "11-34",
+          "11-28",
+          "11-25",
+          "12-25"
+        ],
+        "explanation": "The second number is your biggest cog. More teeth on the back = easier pedaling, so 11-34 wins on a steep hill."
       }
     },
     {
       "id": "find-headset",
       "kind": "locate",
       "prompt": "Find the headset.",
-      "answer": ["headset"],
-      "explanation": "The headset is the set of bearings at the top and bottom of the head tube, the short front tube the fork steers through.",
+      "answer": [
+        "headset"
+      ],
+      "explanation": "The headset is the bearings at the top and bottom of the head tube - the short tube up front that the fork turns inside.",
       "followUp": {
         "prompt": "You squeeze the front brake, rock the bike back and forth, and feel a clunk. Most likely cause?",
-        "options": ["A loose headset", "An underinflated front tire", "Worn brake pads", "A stem that's too long"],
-        "explanation": "That's the classic headset rock test. Worn pads make braking weak, not clunky."
+        "options": [
+          "A loose headset",
+          "An underinflated front tire",
+          "Worn brake pads",
+          "A stem that's too long"
+        ],
+        "explanation": "That's the classic headset rock test. Worn brake pads make braking weak, not clunky."
       }
     },
     {
       "id": "find-stem",
       "kind": "locate",
       "prompt": "Find the stem.",
-      "answer": ["stem"],
-      "explanation": "The stem is the short arm connecting the handlebars to the fork's steerer tube.",
+      "answer": [
+        "stem"
+      ],
+      "explanation": "The stem is the short arm that connects your handlebars to the fork.",
       "followUp": {
         "prompt": "Swapping to a shorter stem mainly changes…",
-        "options": ["How far you reach to the handlebars", "Your saddle height", "Your gear range", "The bike's wheelbase"],
-        "explanation": "Stem length moves the bars closer or farther away. It's one of the cheapest fit fixes when you feel too stretched out."
+        "options": [
+          "How far you reach to the handlebars",
+          "Your saddle height",
+          "Your gear range",
+          "The bike's wheelbase"
+        ],
+        "explanation": "A shorter stem pulls the bars closer to you. It's one of the cheapest fit fixes if you feel too stretched out."
       }
     },
     {
       "id": "find-hub",
       "kind": "locate",
       "prompt": "Find a hub.",
-      "answer": ["hubs"],
-      "explanation": "Hubs sit at the very center of each wheel, where the spokes meet.",
+      "answer": [
+        "hubs"
+      ],
+      "explanation": "The hubs are at the very center of each wheel, where all the spokes meet.",
       "followUp": {
         "prompt": "Which part of the rear hub lets you coast without the pedals turning?",
-        "options": ["The freehub", "The bottom bracket", "The derailleur hanger", "The thru-axle"],
-        "explanation": "The freehub ratchets: it grabs when you pedal and clicks freely when you stop. The bottom bracket is the bearing your cranks spin on."
+        "options": [
+          "The freehub",
+          "The bottom bracket",
+          "The derailleur hanger",
+          "The thru-axle"
+        ],
+        "explanation": "The freehub ratchets: it grabs when you pedal and clicks freely when you stop (that's the clicky sound when you coast). The bottom bracket is what your cranks spin on."
       }
     },
     {
       "id": "find-chainrings",
       "kind": "locate",
       "prompt": "Find the chainrings.",
-      "answer": ["crankset"],
-      "explanation": "The chainrings are the big toothed rings on the crankset, where your pedals attach.",
+      "answer": [
+        "crankset"
+      ],
+      "explanation": "The chainrings are the big toothed rings up front, attached to the arms your pedals screw into.",
       "followUp": {
         "prompt": "Which chainring setup is easier on hills?",
-        "options": ["50/34 (compact)", "53/39 (standard)", "They're identical", "Chainrings don't affect climbing"],
-        "explanation": "Smaller chainrings are easier to turn. A compact's 34-tooth small ring is noticeably easier than a 39."
+        "options": [
+          "50/34 (compact)",
+          "53/39 (standard)",
+          "They're identical",
+          "Chainrings don't affect climbing"
+        ],
+        "explanation": "Smaller chainrings are easier to turn. A compact's 34 tooth small ring feels noticeably easier on hills than a 39."
       }
     },
     {
       "id": "find-levers",
       "kind": "locate",
       "prompt": "Find the brake/shift levers.",
-      "answer": ["brake-shift-levers"],
-      "explanation": "They're mounted on the front curve of the drop bars. The rubbery top is called the hood.",
+      "answer": [
+        "brake-shift-levers"
+      ],
+      "explanation": "They're on the front curve of the drop bars. The rubbery top part is called the hood.",
       "followUp": {
         "prompt": "On most road bikes, the left-hand lever shifts…",
-        "options": ["The front derailleur (chainrings)", "The rear derailleur (cassette)", "Both derailleurs", "Nothing, it only brakes"],
-        "explanation": "Left hand = front = big jumps. Right hand = rear = small jumps. (1x bikes have no front shifting, so the left lever only brakes.)"
+        "options": [
+          "The front derailleur (chainrings)",
+          "The rear derailleur (cassette)",
+          "Both derailleurs",
+          "Nothing, it only brakes"
+        ],
+        "explanation": "Left hand = front = big jumps. Right hand = back = small jumps. (I didn't know this for a whole month, so you're already ahead of me.)"
       }
     },
     {
       "id": "find-seatpost",
       "kind": "locate",
       "prompt": "Find the seatpost.",
-      "answer": ["seatpost"],
-      "explanation": "The seatpost is the tube between the saddle and the frame.",
+      "answer": [
+        "seatpost"
+      ],
+      "explanation": "The seatpost is the tube between your saddle and the frame.",
       "followUp": {
         "prompt": "Why wrap a strip of tape where the seatpost enters the frame?",
         "options": [
@@ -123,15 +171,17 @@
           "To protect the paint from your shorts",
           "It's required by race rules"
         ],
-        "explanation": "If the tape moves, your saddle height is changing without you noticing. A slipping post is common after travel or over-greased clamps."
+        "explanation": "If the tape moves, your saddle height is changing and you won't even feel it happen. It happens a lot after traveling with your bike."
       }
     },
     {
       "id": "find-fork",
       "kind": "locate",
       "prompt": "Find the fork.",
-      "answer": ["fork"],
-      "explanation": "The fork is the two-legged piece holding the front wheel.",
+      "answer": [
+        "fork"
+      ],
+      "explanation": "The fork is the two-legged piece holding your front wheel.",
       "followUp": {
         "prompt": "You crash, and your carbon fork looks fine. Best move?",
         "options": [
@@ -140,15 +190,17 @@
           "Tighten the headset and carry on",
           "Nothing. Carbon can't be damaged in a crash"
         ],
-        "explanation": "Carbon can be damaged inside without visible marks. The fork is holding your front wheel, so it's worth a proper inspection."
+        "explanation": "Carbon can get damaged on the inside with zero visible marks. The fork is literally holding your front wheel on, so get it looked at."
       }
     },
     {
       "id": "find-aero-bars",
       "kind": "locate",
       "prompt": "Find the aero bars.",
-      "answer": ["aero-bars"],
-      "explanation": "The clip-on extensions sticking forward over the handlebars, with arm pads behind them.",
+      "answer": [
+        "aero-bars"
+      ],
+      "explanation": "They're the clip-on extensions sticking out over the handlebars, with arm pads behind them.",
       "followUp": {
         "prompt": "Where should your hands be on a fast, twisty descent?",
         "options": [
@@ -157,94 +209,128 @@
           "Either, it doesn't matter",
           "On the tops, right next to the stem"
         ],
-        "explanation": "You can't brake from the extensions. Use the base bar or hoods for corners, descents and crowded sections."
+        "explanation": "You can't brake from the extensions. Sit up onto the base bar or hoods for corners, downhills and crowded sections."
       }
     },
     {
       "id": "diag-skip-new-chain",
       "kind": "diagnose",
       "prompt": "You just fitted a new chain and now it skips when you pedal hard. Shifting is adjusted. Tap the part that's most likely worn.",
-      "answer": ["cassette", "crankset"],
-      "explanation": "Chains and cogs wear together. A fresh chain on worn cassette cogs (or worn chainring teeth) slips under load. Usually it's the cassette."
+      "answer": [
+        "cassette",
+        "crankset"
+      ],
+      "explanation": "Chains and cogs wear out together. A fresh chain on a worn cassette (or worn chainring teeth) slips when you push hard. Most of the time it's the cassette."
     },
     {
       "id": "diag-creak",
       "kind": "diagnose",
       "prompt": "There's a creak on every pedal stroke, and it stops when you coast. Tap a likely culprit.",
-      "answer": ["pedals", "crankset"],
-      "explanation": "A noise that follows your pedal strokes points to the pedals/cleats or cranks. Check pedal threads and crank bolts first. Seatpost creaks usually change when you stand up."
+      "answer": [
+        "pedals",
+        "crankset"
+      ],
+      "explanation": "A noise that matches your pedal strokes usually means the pedals, cleats or cranks. Check the pedal threads and crank bolts first. Seatpost creaks usually change when you stand up."
     },
     {
       "id": "diag-drop-inside",
       "kind": "diagnose",
       "prompt": "Your chain keeps falling off the inside when you shift to the small chainring. Which part needs adjusting?",
-      "answer": ["front-derailleur"],
-      "explanation": "The front derailleur's inner limit screw stops it pushing the chain too far. Dropping to the inside means it's set too far in, or you shifted while mashing the pedals."
+      "answer": [
+        "front-derailleur"
+      ],
+      "explanation": "The front derailleur has a 'limit screw' that stops it from pushing the chain too far. Dropping it to the inside means that's set too far in (or you shifted while mashing the pedals)."
     },
     {
       "id": "diag-tipped-over",
       "kind": "diagnose",
       "prompt": "Your bike tipped over in transition onto its chain side. Now the rear shifting is jumpy. What most likely got bent?",
-      "answer": ["rear-derailleur"],
-      "explanation": "The rear derailleur and its hanger stick out on the drive side, so they take the hit. A bent hanger makes shifting erratic and can push the derailleur into the spokes."
+      "answer": [
+        "rear-derailleur"
+      ],
+      "explanation": "The rear derailleur and its hanger stick out on the chain side, so they take the hit. A bent hanger makes shifting jumpy and can even push the derailleur into your spokes."
     },
     {
       "id": "diag-knee-front",
       "kind": "diagnose",
       "prompt": "The front of your knees hurt and you feel cramped, like your knees stay very bent. What would you adjust first?",
-      "answer": ["seatpost", "saddle"],
-      "explanation": "Pain at the front of the knee often means the saddle is too low. Raise the seatpost a few millimeters at a time."
+      "answer": [
+        "seatpost",
+        "saddle"
+      ],
+      "explanation": "Pain at the front of your knee usually means your saddle is too low. Raise the seatpost a few millimeters at a time. (Mine was an inch and a half too low before my first bike fit.)"
     },
     {
       "id": "diag-contaminated",
       "kind": "diagnose",
       "prompt": "You sprayed lube on your chain. Now your disc brakes squeal and barely stop. Tap what got contaminated.",
-      "answer": ["brakes"],
-      "explanation": "Oil on disc pads or rotors kills braking. Clean rotors with isopropyl alcohol. Contaminated pads usually need replacing."
+      "answer": [
+        "brakes"
+      ],
+      "explanation": "Oil on disc pads or rotors kills your braking. Clean the rotors with rubbing alcohol. Oily pads usually need to be replaced."
     },
     {
       "id": "diag-wobble",
       "kind": "diagnose",
       "prompt": "On a rim-brake bike, the rim brushes one brake pad once every revolution. What needs fixing?",
-      "answer": ["wheels"],
-      "explanation": "The rim is out of true: it wobbles side to side. A shop (or a spoke key and patience) can true it. On a disc bike, a rub once per turn is often a bent rotor instead."
+      "answer": [
+        "wheels"
+      ],
+      "explanation": "The rim is out of 'true', meaning it wobbles side to side. A bike shop (or a spoke wrench and a lot of patience) can fix it. On a disc bike, a rub once per spin is usually a bent rotor instead."
     },
     {
       "id": "diag-notchy-steering",
       "kind": "diagnose",
       "prompt": "Steering feels like it 'sticks' in the straight-ahead position. Tap the culprit.",
-      "answer": ["headset"],
-      "explanation": "A notchy headset usually means worn or pitted bearings. It makes small steering corrections feel jerky."
+      "answer": [
+        "headset"
+      ],
+      "explanation": "Notchy steering usually means the headset bearings are worn out. It makes little steering corrections feel jerky."
     },
     {
       "id": "diag-stretched",
       "kind": "diagnose",
       "prompt": "You feel stretched out and your hands go numb. A fitter wants to bring the bars closer without changing the frame. Tap what they'd swap.",
-      "answer": ["stem", "handlebars"],
-      "explanation": "A shorter stem (or bars with less reach) brings the hands closer. It's one of the cheapest, most common fit fixes."
+      "answer": [
+        "stem",
+        "handlebars"
+      ],
+      "explanation": "A shorter stem (or bars that don't reach as far forward) brings your hands closer. It's one of the cheapest and most common fit fixes."
     },
     {
       "id": "diag-freehub",
       "kind": "diagnose",
       "prompt": "When you stop pedaling and coast, the pedals keep turning and the chain goes slack. Tap where the problem is.",
-      "answer": ["hubs"],
-      "explanation": "The freehub inside the rear hub should let the wheel spin while the pedals stay still. If it's sticky, the wheel drags the chain forward."
+      "answer": [
+        "hubs"
+      ],
+      "explanation": "The freehub inside your back hub is supposed to let the wheel spin while your pedals stay still. If it's sticky, the wheel drags the chain along with it."
     },
     {
       "id": "id-cassette",
       "kind": "identify",
       "part": "cassette",
       "prompt": "What's the highlighted part?",
-      "options": ["Cassette", "Chainring", "Disc rotor", "Freehub"],
-      "explanation": "Those are the rear cogs: the cassette. The disc rotor also sits at the hub, but it's a single flat brake disc on the other side. The freehub is hidden underneath the cassette."
+      "options": [
+        "Cassette",
+        "Chainring",
+        "Disc rotor",
+        "Freehub"
+      ],
+      "explanation": "Those are the gears on the back wheel, so it's the cassette. The disc rotor also sits at the hub, but it's one flat brake disc on the other side. The freehub is hidden underneath the cassette."
     },
     {
       "id": "id-brakes",
       "kind": "identify",
       "part": "brakes",
       "prompt": "What's the highlighted part?",
-      "options": ["Disc brake (rotor + caliper)", "Hub", "Quick-release skewer", "Speed sensor"],
-      "explanation": "A disc brake: a caliper squeezes a metal rotor at the hub instead of the wheel rim.",
+      "options": [
+        "Disc brake (rotor + caliper)",
+        "Hub",
+        "Quick-release skewer",
+        "Speed sensor"
+      ],
+      "explanation": "That's a disc brake: a caliper squeezes a metal rotor at the hub instead of squeezing the rim.",
       "followUp": {
         "prompt": "What's the big advantage of disc brakes over rim brakes?",
         "options": [
@@ -253,7 +339,7 @@
           "They never need maintenance",
           "They make the wheels more aero"
         ],
-        "explanation": "Discs brake away from the wet, dirty rim, so they stay strong in the rain and don't wear out your rims. They're usually a bit heavier."
+        "explanation": "Disc brakes grab a rotor away from the wet, dirty rim, so they stay strong in the rain and don't wear out your rims. They're usually a little heavier though."
       }
     },
     {
@@ -261,40 +347,65 @@
       "kind": "identify",
       "part": "front-derailleur",
       "prompt": "What's the highlighted part?",
-      "options": ["Front derailleur", "Rear derailleur", "Chain catcher", "Bottom bracket"],
-      "explanation": "It sits above the chainrings, so it's the front derailleur. A chain catcher is a small stop that keeps the chain from falling off the inside."
+      "options": [
+        "Front derailleur",
+        "Rear derailleur",
+        "Chain catcher",
+        "Bottom bracket"
+      ],
+      "explanation": "It's sitting right above the chainrings, so it's the front derailleur. A chain catcher is a tiny stopper that keeps your chain from falling off the inside."
     },
     {
       "id": "id-headset",
       "kind": "identify",
       "part": "headset",
       "prompt": "What's the highlighted part?",
-      "options": ["Headset", "Stem", "Bottom bracket", "Seat clamp"],
-      "explanation": "The headset bearings sit at the top and bottom of the head tube. The bottom bracket is the same idea for the cranks."
+      "options": [
+        "Headset",
+        "Stem",
+        "Bottom bracket",
+        "Seat clamp"
+      ],
+      "explanation": "The headset bearings sit at the top and bottom of the head tube. The bottom bracket is the same idea, but for your cranks."
     },
     {
       "id": "id-rear-derailleur",
       "kind": "identify",
       "part": "rear-derailleur",
       "prompt": "What's the highlighted part?",
-      "options": ["Rear derailleur", "Front derailleur", "Rear brake caliper", "Chain tensioner for a single-speed"],
-      "explanation": "Two pulley wheels hanging below the cassette means it's the rear derailleur."
+      "options": [
+        "Rear derailleur",
+        "Front derailleur",
+        "Rear brake caliper",
+        "Chain tensioner for a single-speed"
+      ],
+      "explanation": "Two little pulley wheels hanging under the cassette = rear derailleur."
     },
     {
       "id": "id-bento",
       "kind": "identify",
       "part": "bento-box",
       "prompt": "What's the highlighted part?",
-      "options": ["Bento box", "Saddlebag", "Electronic shifting battery", "Aero water bottle"],
-      "explanation": "A bento box sits on the top tube for snacks you can reach while riding. A saddlebag (for tools and a tube) hangs under the saddle."
+      "options": [
+        "Bento box",
+        "Saddlebag",
+        "Electronic shifting battery",
+        "Aero water bottle"
+      ],
+      "explanation": "A bento box sits on the top tube for snacks you can grab while riding. A saddlebag (for tools and a spare tube) hangs under your seat."
     },
     {
       "id": "id-hub",
       "kind": "identify",
       "part": "hubs",
       "prompt": "What's the highlighted part?",
-      "options": ["Hub", "Bottom bracket", "Disc rotor", "Cassette"],
-      "explanation": "The hub is the center of the wheel that the spokes connect to. It holds the bearings the wheel spins on."
+      "options": [
+        "Hub",
+        "Bottom bracket",
+        "Disc rotor",
+        "Cassette"
+      ],
+      "explanation": "The hub is the middle of the wheel where the spokes connect. It holds the bearings the wheel spins on."
     },
     {
       "id": "c-hardest-gear",
@@ -307,7 +418,7 @@
         "Big chainring + biggest rear cog",
         "Small chainring + smallest rear cog"
       ],
-      "explanation": "Big in front + small in back = hardest (fastest). Small in front + big in back = easiest. 'Big-big' is a middle gear that also strains the chain."
+      "explanation": "Big ring up front + small cog in back = your hardest (fastest) gear. Small up front + big in back = your easiest. 'Big-big' is actually a middle gear that also strains your chain."
     },
     {
       "id": "c-cross-chain",
@@ -320,7 +431,7 @@
         "It's against race rules",
         "It disengages the freehub"
       ],
-      "explanation": "That's 'cross-chaining'. It works, but the angle wears the drivetrain and can rub the front derailleur. There's almost always a similar gear on the other chainring."
+      "explanation": "That's called 'cross-chaining'. It works, but the angle wears out your drivetrain and can rub the front derailleur. There's almost always a similar gear on the other chainring."
     },
     {
       "id": "c-chain-wear",
@@ -333,7 +444,7 @@
         "Keep riding until 1.5%",
         "Replace the cassette only"
       ],
-      "explanation": "11- and 12-speed chains are usually replaced around 0.5%. Past that, a worn chain starts eating the cassette and chainrings, which cost much more."
+      "explanation": "11 and 12 speed chains usually get replaced around 0.5%. Past that, a worn chain starts eating your cassette and chainrings, which cost way more. (I had to replace mine on Cam pretty early.)"
     },
     {
       "id": "c-tubeless",
@@ -346,7 +457,7 @@
         "They're always lighter than tires with tubes",
         "They make shifting smoother"
       ],
-      "explanation": "Liquid sealant plugs small holes as you ride, and without a tube to pinch you can run lower pressure for grip and comfort. You still need to top them up."
+      "explanation": "Liquid sealant inside the tire plugs small holes while you ride, and with no tube to pinch you can run lower pressure for more grip and comfort. You still have to top them up though."
     },
     {
       "id": "c-short-cranks",
@@ -359,7 +470,7 @@
         "They let you run bigger chainrings",
         "Race rules require them on tri setups"
       ],
-      "explanation": "In aero you're folded forward. Shorter cranks keep your knee from coming up as high at the top of the stroke, so the aero position is easier to hold."
+      "explanation": "In aero you're folded forward. Shorter cranks keep your knees from coming up as high at the top of each pedal stroke, so you can hold the position longer."
     },
     {
       "id": "c-lay-down",
@@ -372,7 +483,7 @@
         "Either side, it doesn't matter",
         "Front wheel off, chain side down"
       ],
-      "explanation": "Laying it chain-side down puts the rear derailleur and hanger on the ground, where they bend easily."
+      "explanation": "Chain side down puts the rear derailleur and its hanger on the ground, and they bend SUPER easily."
     },
     {
       "id": "c-torque",
@@ -385,7 +496,7 @@
         "Race officials check bolt torque",
         "It only matters on steel frames"
       ],
-      "explanation": "Clamps have a maximum torque printed on them. Too loose and the bars slip, too tight and carbon parts can crack, sometimes without you seeing it."
+      "explanation": "Every clamp has a max torque printed on it. Too loose and your bars slip, too tight and carbon parts can crack (sometimes without you seeing it)."
     },
     {
       "id": "c-wheel-swap",
@@ -398,7 +509,7 @@
         "Only the front wheel will work",
         "Yes, if you use wider tires"
       ],
-      "explanation": "Disc wheels have rotor mounts and usually different axles, and rim-brake bikes need a braking surface on the rim. Match the wheels to the bike's brake type."
+      "explanation": "Disc wheels have rotor mounts and usually different axles, and rim brake bikes need a braking surface on the rim. Match your wheels to your brake type."
     },
     {
       "id": "c-deep-wheels",
@@ -411,7 +522,7 @@
         "More comfortable, but slower",
         "Better braking, but heavier tires"
       ],
-      "explanation": "Deep rims slice through the air at triathlon speeds, but they catch side winds. On gusty courses, many riders pick a shallower front wheel."
+      "explanation": "Deep rims cut through the air at triathlon speeds, but they catch side winds too. On windy courses a lot of people pick a shallower front wheel."
     }
   ]
 }

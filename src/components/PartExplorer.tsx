@@ -205,7 +205,7 @@ export default function PartExplorer({ topic }: { topic: Topic }) {
             )}
           </IllustrationStage>
           <p className="mt-2 px-4 text-center text-sm text-muted sm:px-0 lg:hidden">
-            Tap a glowing dot (or the part itself) to learn what it does.
+            Tap any glowing dot (or the part itself) to see what it does!
           </p>
         </div>
 
@@ -231,7 +231,7 @@ export default function PartExplorer({ topic }: { topic: Topic }) {
   )
 }
 
-function EmptyPanel({ topicTitle, count }: { topicTitle: string; count: number }) {
+function EmptyPanel({ count }: { topicTitle?: string; count: number }) {
   return (
     <div className="flex flex-col gap-4">
       <p className="text-xs font-bold tracking-widest text-accent uppercase">{count} parts to explore</p>
@@ -241,8 +241,8 @@ function EmptyPanel({ topicTitle, count }: { topicTitle: string; count: number }
         Click to pin it.
       </h3>
       <p className="leading-relaxed text-muted">
-        Every glowing dot is a part of the {topicTitle.toLowerCase()} setup. You'll get what it is, why it matters on race day, what
-        going wrong looks like, and what to look for when buying.
+        Every glowing dot is a part of the bike. Click one and I'll tell you what it does, why it matters on race day, how to tell
+        when it's acting up, and what to look for if you're buying one.
       </p>
       <ul className="mt-2 space-y-2 text-sm text-muted">
         <li>

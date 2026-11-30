@@ -70,7 +70,7 @@ export default function DetailCard({ part, systems, index, total, onClose, onPre
         <p className="leading-relaxed text-fg/85">{part.whyItMatters}</p>
       </Section>
 
-      <Section title="Signs of trouble" icon="⚠">
+      <Section title="Signs it's acting up" icon="⚠">
         <ul className="space-y-2">
           {part.signsOfTrouble.map((s) => (
             <li key={s} className="flex gap-2.5 leading-snug text-fg/85">
@@ -142,7 +142,7 @@ function FailureNote({ note }: { note: string }) {
       <span aria-hidden className="absolute -top-2.5 left-1/2 h-5 w-20 -translate-x-1/2 rotate-2 bg-accent/80" />
       <h3 className="mb-1 text-[11px] font-bold tracking-widest text-[#7a6a1f] uppercase">How I failed at this</h3>
       <p className={`font-hand text-2xl leading-tight ${empty ? 'opacity-60' : ''}`}>
-        {empty ? 'Story incoming… I definitely have one.' : note}
+        {empty ? 'Story coming soon (trust me, I have one)' : note}
       </p>
     </section>
   )

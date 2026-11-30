@@ -67,10 +67,10 @@ const KIND_LABEL: Record<QuizQuestion['kind'], string> = {
 }
 
 function verdict(pct: number) {
-  if (pct >= 90) return 'Certified bike nerd. Barely a failure.'
-  if (pct >= 70) return "Solid. You'd survive a bike shop conversation."
-  if (pct >= 40) return "Failing forward. That's the whole point."
-  return 'Peak failure. The perfect starting point.'
+  if (pct >= 90) return 'Okay you actually know your stuff. Teach me??'
+  if (pct >= 70) return "Solid! You'd survive a bike shop conversation."
+  if (pct >= 40) return "Failing forward - which is literally the whole point :)"
+  return 'Peak failure. Honestly the perfect place to start.'
 }
 
 function readBest(key: string): number | null {
@@ -447,7 +447,7 @@ function Feedback({
       className={`mt-4 animate-rise rounded-2xl border p-4 ${correct ? 'border-good/40 bg-good/[0.07]' : 'border-bad/40 bg-bad/[0.07]'}`}
     >
       <p className={`font-display text-lg font-bold ${correct ? 'text-good' : 'text-bad'}`}>
-        {correct ? '✓ Nailed it.' : '✗ Not quite.'}
+        {correct ? "✓ Let's gooo!" : '✗ Not quite (been there).'}
         {tappedWrong && <span className="font-sans text-base font-normal text-fg/80"> You tapped the {tappedWrong.toLowerCase()}.</span>}
       </p>
       <p className="mt-1.5 leading-relaxed text-fg/85">{explanation}</p>
@@ -496,10 +496,10 @@ function PartTag({ part, topic, tone }: { part?: Part; topic: Topic; tone: 'good
 function StartScreen({ topic, quiz, best, onStart }: { topic: Topic; quiz: TopicQuiz; best: number | null; onStart: (n?: number) => void }) {
   const counts = quiz.questions.reduce<Record<string, number>>((m, q) => ((m[q.kind] = (m[q.kind] ?? 0) + 1), m), {})
   const kinds: { kind: QuizQuestion['kind']; text: string }[] = [
-    { kind: 'locate', text: 'Tap the part on the bike, then answer what it actually does.' },
-    { kind: 'diagnose', text: 'A real problem. Tap the part that’s causing it.' },
-    { kind: 'identify', text: 'A part lights up. Name it from lookalikes.' },
-    { kind: 'choice', text: 'Gearing, wear, fit and race-day calls.' },
+    { kind: 'locate', text: 'Find the part on the bike, then tell me what it actually does.' },
+    { kind: 'diagnose', text: "Something's wrong with the bike. Tap the part that's causing it." },
+    { kind: 'identify', text: 'A part lights up. Name it (the wrong answers are sneaky).' },
+    { kind: 'choice', text: 'Gears, wear and tear, fit, and race-day calls.' },
   ]
   return (
     <section className="grid items-center gap-10 pt-8 pb-6 sm:pt-14 lg:grid-cols-[1fr_minmax(0,1fr)]">
@@ -629,7 +629,7 @@ function DoneScreen({
 
       {missed.length > 0 && (
         <div className="mt-10">
-          <h2 className="font-display text-2xl font-bold">What to review</h2>
+          <h2 className="font-display text-2xl font-bold">Stuff to go over</h2>
           <ul className="mt-4 space-y-3">
             {missed.map((d) => {
               const i = deck.indexOf(d)

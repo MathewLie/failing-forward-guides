@@ -7,8 +7,8 @@ import { usePageMeta } from '../hooks/usePageMeta'
 
 export default function HubPage() {
   usePageMeta(
-    'Failing Forward Guides · Learn it the hard way, faster',
-    'Beginner-friendly, interactive guides to triathlon gear and skills, written by someone learning them in real time. Start with Biking for Failures.',
+    "Failing Forward Guides · Learn it the hard way (so you don't have to)",
+    'Beginner guides to triathlon gear and skills, made by someone learning it all in real time. Start with Biking for Failures.',
   )
 
   return (
@@ -23,8 +23,9 @@ export default function HubPage() {
             for <span className="text-accent">Failures.</span>
           </h1>
           <p className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-fg/80 [animation-delay:160ms] sm:text-xl">
-            I'm learning triathlon in public and failing at most of it. These are the guides I wish I'd had: plain English, no gatekeeping,
-            built while training for my first IRONMAN 70.3.
+            Hey I'm Matt! I signed up for an IRONMAN 70.3 with zero triathlon experience, and I've been failing my way
+            through it ever since. These are the guides I wish I had when I started - no gatekeeping, no confusing jargon, just
+            what I learned the hard way.
           </p>
         </section>
 
