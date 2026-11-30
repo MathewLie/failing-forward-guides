@@ -89,10 +89,48 @@ export interface IllustrationProps {
 
 export type Tone = 'light' | 'mid' | 'dark' | 'tire'
 
+/** A multiple-choice step. options[0] is ALWAYS the correct answer — they're shuffled at runtime. */
+export interface QuizChoice {
+  prompt: string
+  options: string[]
+  explanation: string
+}
+
+/**
+ * One quiz question (quiz.json → questions[]).
+ *  - locate:   "Find the front derailleur." Player taps the part on the illustration.
+ *  - diagnose: a symptom/scenario; player taps the part that's the likely culprit.
+ *  - identify: a part is highlighted; player names it (options[0] correct).
+ *  - choice:   concept question (options[0] correct); `part` is highlighted for context.
+ * Any question can add a `followUp` choice (e.g. "…and what does it do?").
+ */
+export interface QuizQuestion {
+  id: string
+  kind: 'locate' | 'diagnose' | 'identify' | 'choice'
+  prompt: string
+  /** locate / diagnose: part ids that count as correct (first one is "the" answer). */
+  answer?: string[]
+  /** identify / choice: options[0] is correct. */
+  options?: string[]
+  /** identify: the highlighted part. choice: optional context part. Also used for "Learn more". */
+  part?: string
+  explanation: string
+  followUp?: QuizChoice
+}
+
+export interface TopicQuiz {
+  title: string
+  tagline: string
+  description: string
+  questions: QuizQuestion[]
+}
+
 export interface Topic {
   meta: TopicMeta
   parts: Part[]
   Illustration: ComponentType<IllustrationProps>
+  /** Optional: adds /<slug>/quiz */
+  quiz?: TopicQuiz
 }
 
 /** Registry entry for the hub page. Live topics carry the full Topic. */

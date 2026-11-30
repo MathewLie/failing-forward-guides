@@ -70,6 +70,9 @@ for (const slug of readdirSync(topicsDir)) {
   const meta = JSON.parse(readFileSync(file, 'utf8'))
   const [l1, ...rest] = meta.title.split(' for ')
   await render(`og-${meta.slug}.png`, card({ eyebrow: meta.eyebrow, line1: l1, line2: rest.join(' for ') || '', sub: 'Tap any part. Learn what it does.', withBike: true }))
+  if (existsSync(join(topicsDir, slug, 'quiz.json'))) {
+    await render(`og-${meta.slug}-quiz.png`, card({ eyebrow: 'The quiz · No gimmes', line1: l1, line2: rest.join(' for ') || '', sub: 'Can you find the front derailleur?', withBike: true }))
+  }
 }
 
 // Apple touch icon

@@ -1,17 +1,17 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type SVGProps } from 'react'
-import type { Part, Topic, Tone } from '../topics/types'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import type { Part, Topic } from '../topics/types'
 import { useMediaQuery } from '../hooks/useMediaQuery'
 import DetailCard from './DetailCard'
 import BottomSheet from './BottomSheet'
 import FilterChips from './FilterChips'
+import IllustrationStage, { viewBoxPct, type PartVisual } from './IllustrationStage'
 
 /**
  * Generic, data-driven explorer. Works for any topic that provides
  * topic.json + parts.json + an Illustration component.
  */
 export default function PartExplorer({ topic }: { topic: Topic }) {
-  const { meta, parts, Illustration } = topic
-  const [vbX, vbY, vbW, vbH] = meta.viewBox.split(/\s+/).map(Number)
+  const { meta, parts } = topic
 
   const [filter, setFilter] = useState<string | null>(null)
   const [showAddons, setShowAddons] = useState(false)
@@ -115,25 +115,17 @@ export default function PartExplorer({ topic }: { topic: Topic }) {
     open(next.id)
   }
 
-  // ---------- props handed to the illustration ----------
-  const partProps = (id: string, tone: Tone = 'mid'): SVGProps<SVGGElement> => {
+  // ---------- visual state per part ----------
+  const visualFor = (id: string): PartVisual | undefined => {
     const p = byId.get(id)
-    const cls = ['part', `tone-${tone}`]
-    if (p && !inFilter(p)) cls.push('is-dimmed')
-    else if (activeId === id) cls.push('is-active')
-    else if (filter) cls.push('is-focus')
-    else if (activeId) cls.push('is-muted')
-    return {
-      id,
-      'data-part': id,
-      className: cls.join(' '),
-      onMouseEnter: canHover ? () => setHovered(id) : undefined,
-      onMouseLeave: canHover ? () => setHovered(null) : undefined,
-      onClick: () => open(id),
-    } as SVGProps<SVGGElement>
+    if (p && !inFilter(p)) return 'dimmed'
+    if (activeId === id) return 'active'
+    if (filter) return 'focus'
+    if (activeId) return 'muted'
+    return undefined
   }
 
-  const pct = (v: number, min: number, size: number) => `${((v - min) / size) * 100}%`
+  const pct = viewBoxPct(meta.viewBox)
 
   const selectedPart = selected ? byId.get(selected) : undefined
   const selectedIndex = selectedPart ? visibleParts.findIndex((p) => p.id === selectedPart.id) : -1
@@ -183,55 +175,27 @@ export default function PartExplorer({ topic }: { topic: Topic }) {
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
         {/* ---------- Illustration + hotspots ---------- */}
-        <div className="relative -mx-4 sm:mx-0">
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0 rounded-[32px] bg-[radial-gradient(60%_55%_at_50%_55%,rgba(168,216,255,0.09),transparent_70%)]"
-          />
-          <div ref={stageRef} className="relative w-full scroll-mt-14" style={{ aspectRatio: `${vbW} / ${vbH}` }}>
-            <svg
-              viewBox={meta.viewBox}
-              className="absolute inset-0 h-full w-full select-none"
-              role="img"
-              aria-label={meta.illustrationLabel}
-            >
-              <ellipse cx={vbX + vbW / 2} cy={vbY + vbH - 12} rx={vbW * 0.44} ry={10} fill="#000" opacity={0.55} />
-              <Illustration part={partProps} showAddons={showAddons} />
-            </svg>
-
-            {visibleParts.map((p) => (
-              <button
-                key={p.id}
-                ref={(el) => {
-                  if (el) hotspotRefs.current.set(p.id, el)
-                  else hotspotRefs.current.delete(p.id)
-                }}
-                type="button"
-                className="hotspot absolute z-10 grid size-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full transition-opacity duration-300 sm:size-9"
-                style={{ left: pct(p.hotspot.x, vbX, vbW), top: pct(p.hotspot.y, vbY, vbH) }}
-                data-active={activeId === p.id}
-                data-dimmed={!inFilter(p)}
-                aria-label={`${p.name}: ${p.oneLiner}`}
-                aria-expanded={selected === p.id}
-                onClick={() => open(p.id)}
-                onMouseEnter={canHover ? () => setHovered(p.id) : undefined}
-                onMouseLeave={canHover ? () => setHovered(null) : undefined}
-                onFocus={() => setHovered(p.id)}
-                onBlur={() => setHovered(null)}
-              >
-                <span className="hotspot-dot" />
-              </button>
-            ))}
-
+        <div>
+          <IllustrationStage
+            topic={topic}
+            showAddons={showAddons}
+            visualFor={visualFor}
+            onHover={setHovered}
+            onSelect={(id) => open(id)}
+            hotspotLabel={(p) => `${p.name}: ${p.oneLiner}`}
+            hotspotExpanded={(id) => selected === id}
+            stageRef={stageRef}
+            hotspotRefs={hotspotRefs}
+          >
             {preview && (
               <div
                 key={preview.id}
                 role="tooltip"
                 className="pointer-events-none absolute z-20 w-60 animate-fade-in rounded-xl border border-line bg-surface/95 p-3 shadow-2xl backdrop-blur"
                 style={{
-                  left: `clamp(0px, calc(${pct(preview.hotspot.x, vbX, vbW)} - 7.5rem), calc(100% - 15rem))`,
-                  top: pct(preview.hotspot.y, vbY, vbH),
-                  transform: (preview.hotspot.y - vbY) / vbH < 0.35 ? 'translateY(26px)' : 'translateY(calc(-100% - 26px))',
+                  left: `clamp(0px, calc(${pct.left(preview.hotspot.x)} - 7.5rem), calc(100% - 15rem))`,
+                  top: pct.top(preview.hotspot.y),
+                  transform: pct.yFrac(preview.hotspot.y) < 0.35 ? 'translateY(26px)' : 'translateY(calc(-100% - 26px))',
                 }}
               >
                 <p className="font-display text-base font-bold text-accent">{preview.name}</p>
@@ -239,7 +203,7 @@ export default function PartExplorer({ topic }: { topic: Topic }) {
                 <p className="mt-2 text-[11px] font-semibold tracking-wider text-muted uppercase">Click to pin details</p>
               </div>
             )}
-          </div>
+          </IllustrationStage>
           <p className="mt-2 px-4 text-center text-sm text-muted sm:px-0 lg:hidden">
             Tap a glowing dot (or the part itself) to learn what it does.
           </p>

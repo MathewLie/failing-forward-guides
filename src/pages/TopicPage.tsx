@@ -5,6 +5,7 @@ import PartExplorer from '../components/PartExplorer'
 import PartList from '../components/PartList'
 import Checklist from '../components/Checklist'
 import { usePageMeta } from '../hooks/usePageMeta'
+import { Link } from '../router'
 
 export default function TopicPage({ topic }: { topic: Topic }) {
   const { meta } = topic
@@ -34,6 +35,11 @@ export default function TopicPage({ topic }: { topic: Topic }) {
           </h1>
           <p className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-fg/80 [animation-delay:160ms] sm:text-xl">{meta.heroBlurb}</p>
           <nav aria-label="On this page" className="mt-6 flex animate-rise flex-wrap gap-2 text-sm font-semibold [animation-delay:220ms]">
+            {topic.quiz && (
+              <Link to={`/${meta.slug}/quiz`} className="rounded-full bg-accent px-4 py-2 text-accent-ink transition active:scale-95">
+                Take the quiz →
+              </Link>
+            )}
             <a href="#all-parts-section" className="rounded-full border border-line px-4 py-2 text-muted transition hover:border-accent hover:text-fg">
               See all parts
             </a>
@@ -46,6 +52,25 @@ export default function TopicPage({ topic }: { topic: Topic }) {
         </section>
 
         <PartExplorer topic={topic} />
+
+        {topic.quiz && (
+          <section className="mt-20">
+            <Link
+              to={`/${meta.slug}/quiz`}
+              className="group relative flex flex-col gap-4 overflow-hidden rounded-[28px] border border-accent/40 bg-surface p-6 transition hover:border-accent sm:flex-row sm:items-center sm:justify-between sm:p-8"
+            >
+              <div aria-hidden className="absolute -right-16 -bottom-24 size-72 rounded-full bg-accent/10 blur-3xl transition group-hover:bg-accent/20" />
+              <div className="relative">
+                <p className="text-xs font-bold tracking-widest text-accent uppercase">Think you've got it?</p>
+                <h2 className="mt-1 font-display text-3xl font-bold tracking-tight">Take the quiz</h2>
+                <p className="mt-1 max-w-md text-fg/75">{topic.quiz.tagline}</p>
+              </div>
+              <span className="relative inline-flex items-center gap-2 self-start rounded-full bg-accent px-5 py-3 font-semibold text-accent-ink transition group-hover:gap-3 sm:self-center">
+                Start <span aria-hidden>→</span>
+              </span>
+            </Link>
+          </section>
+        )}
 
         <div className="mt-24">
           <PartList topic={topic} />

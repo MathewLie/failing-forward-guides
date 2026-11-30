@@ -50,6 +50,9 @@ export default function HubPage() {
                       </span>
                       <h3 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">{entry.topic.meta.title}</h3>
                       <p className="mt-2 max-w-lg text-fg/75">{entry.topic.meta.tagline}</p>
+                      {entry.topic.quiz && (
+                        <p className="mt-2 text-sm font-semibold text-accent">+ {entry.topic.quiz.questions.length}-question quiz</p>
+                      )}
                     </div>
                     <span className="relative inline-flex items-center gap-2 self-start rounded-full bg-accent px-5 py-3 font-semibold text-accent-ink transition group-hover:gap-3 sm:self-center">
                       Explore {entry.topic.parts.length} parts <span aria-hidden>→</span>

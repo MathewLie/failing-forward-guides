@@ -10,6 +10,8 @@
   --color-accent: #a8d8ff;
   --color-accent-ink: #06192b;
   --color-paper: #fff7c2;
+  --color-good: #86efac;
+  --color-bad: #ff8a8a;
 
   --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
@@ -19,6 +21,7 @@
   --animate-sheet-up: sheet-up 0.38s cubic-bezier(0.2, 0.9, 0.25, 1) both;
   --animate-fade-in: fade-in 0.25s ease-out both;
   --animate-rise: rise 0.6s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+  --animate-shake: shake 0.4s ease-in-out;
 
   @keyframes slide-in {
     from { opacity: 0; transform: translateX(24px); }
@@ -35,6 +38,11 @@
   @keyframes rise {
     from { opacity: 0; transform: translateY(16px); }
     to { opacity: 1; transform: none; }
+  }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
   }
 }
 
@@ -84,6 +92,17 @@ body {
 .part.is-muted { opacity: 0.38; }
 .part.is-dimmed { opacity: 0.1; }
 .part.is-focus { color: color-mix(in srgb, var(--color-accent) 70%, #fff); }
+.part.is-static { cursor: default; }
+.part.is-correct {
+  color: var(--color-good);
+  opacity: 1;
+  filter: drop-shadow(0 0 8px rgb(134 239 172 / 0.7));
+}
+.part.is-wrong {
+  color: var(--color-bad);
+  opacity: 1;
+  filter: drop-shadow(0 0 8px rgb(255 138 138 / 0.65));
+}
 .part.is-active {
   color: var(--color-accent);
   opacity: 1;
