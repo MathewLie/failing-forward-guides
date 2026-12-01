@@ -10,7 +10,7 @@ import mattPhoto from '../assets/matt.webp'
 export default function HubPage() {
   usePageMeta(
     "Failing Forward Guides · Learn it the hard way (so you don't have to)",
-    'Beginner guides to triathlon gear and skills, made by someone learning it all in real time. Start with Biking for Failures.',
+    'Beginner guides to triathlon gear and skills, made by someone learning it all in real time. Start with Biking for Fail-ers.',
   )
 
   return (
@@ -23,7 +23,7 @@ export default function HubPage() {
             <h1 className="mt-4 animate-rise font-display text-[clamp(2.75rem,13vw,6.5rem)] leading-[0.92] font-bold tracking-tighter [animation-delay:80ms]">
               <span className="text-muted">[</span>Topic<span className="text-muted">]</span>
               <br />
-              for <Scribble>Failures</Scribble>
+              for <Scribble>Fail-ers</Scribble>
               <span className="text-accent">.</span>
             </h1>
             <p className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-fg/80 [animation-delay:160ms] sm:text-xl">

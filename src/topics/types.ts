@@ -53,7 +53,7 @@ export interface ChecklistGroup {
 /** The shape of a topic's topic.json. */
 export interface TopicMeta {
   slug: string
-  /** e.g. "Biking for Failures" */
+  /** e.g. "Biking for Fail-ers" */
   title: string
   /** Short label for nav and cards, e.g. "Biking" */
   shortTitle: string

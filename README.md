@@ -1,6 +1,6 @@
 # Failing Forward Guides
 
-Interactive "[Topic] for Failures" guides. First up: **Biking for Failures**, an explorable road bike.
+Interactive "[Topic] for Fail-ers" guides. First up: **Biking for Fail-ers**, an explorable road bike.
 
 Vite + React + TypeScript + Tailwind v4. Static site, no backend, deploys to Netlify.
 
@@ -80,7 +80,7 @@ Rules: **the correct option is always first** (it's shuffled on screen), ids mus
 ## Add a new topic (e.g. Swimming)
 
 1. **Copy the folder:** `src/topics/bikes` → `src/topics/swimming`.
-2. **Edit `topic.json`:** `slug` (becomes the URL, `/swimming`), `title` ("Swimming for Failures"), copy, `systems` (the filter chips), and `viewBox`. Remove `checklist` / `addonSystem` if you don't need them.
+2. **Edit `topic.json`:** `slug` (becomes the URL, `/swimming`), `title` ("Swimming for Fail-ers"), copy, `systems` (the filter chips), and `viewBox`. Remove `checklist` / `addonSystem` if you don't need them.
 3. **Edit `parts.json`:** one object per part. `id` is the deep-link hash (`/swimming#goggles`), `system` must match a system id, and `hotspot` is an `{x, y}` inside your viewBox.
 4. **Draw the illustration** (rename `BikeIllustration.tsx`). Wrap each part in `<g {...part('goggles', 'light')}>` and use `currentColor` for anything that should glow when highlighted. Tones: `light | mid | dark | tire`. Optional: `className="draw" pathLength={1}` on a stroke for the draw-on intro.
 5. *(Optional)* add a `quiz.json` and import it in `index.ts` as `quiz`. That gives you `/swimming/quiz` for free.
